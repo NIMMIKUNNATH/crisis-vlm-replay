@@ -26,7 +26,7 @@ models/roberta-large/
 
 - `code/prepare_data.py`, `code/embed.py`, and `code/vlm_label.py` prepare inputs and model outputs.
 - `code/replay.py <mmd|hum> <suite> all <seeds>` runs the hourly replay. Available suites are defined in that script.
-- `code/rq5_crisismmd.py`, `code/rq5_humaid.py`, and related `rq5_*.py` scripts reproduce the fine-tuned-model, trust-rule, and routing analyses.
+- `code/rq5_crisismmd.py`, `code/rq5_humaid.py`, and related `code/rq5_*.py` scripts reproduce the fine-tuned-model, trust-rule, and routing analyses.
 - `code/extract_metrics.py`, `code/make_tables.py`, and `code/make_figures.py` produce evaluation summaries and figures.
 
 The `splits/` CSV files record event/fold assignments, replay-window membership, and nested-training relationships. `code/metrics.py` defines the shared evaluation measures.
